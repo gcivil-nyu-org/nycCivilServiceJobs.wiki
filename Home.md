@@ -1,1 +1,1 @@
-# Welcome to the wiki page for nycCivilServiceJobs
+# Welcome to the wiki for nycCivilServiceJobs

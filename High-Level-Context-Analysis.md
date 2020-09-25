@@ -16,6 +16,10 @@ User who has an account on the website and has identified themselves as a Hiring
 ### Administrator
 Admin is the one who manages and maintains the application on the backend. Admin would also be playing the lead role in user support crew.
 
+### Data Source / Server
+The backend data manager and recommendation system. 
+
+
 # Epics
 
 ### Register/Sign-in
@@ -48,3 +52,13 @@ Users can submit requests and ask questions in the Support section. These reques
 ### Approve/Deny Hiring Managers Registration
 Not all the users can register as a Hiring Manager since Hiring Managers will have access to see job seekers' profiles. The user has to raise a request to be registered as a Hiring Manager.\
 This request will be reviewed by the admin and would be approved or denied based on the findings.
+
+### Notify Subscribed Users 
+Users will be notified when relevant information regarding exam results, upcoming exams and job postings are available. 
+
+### Update jobs and exams results in real-time
+This will include creating automated jobs and scripts to periodically fetch job postings and exam results from NYC open data and update the database.
+
+### Recommend Jobs
+Match and recommend jobs to users based on experience, location and exams taken.
+

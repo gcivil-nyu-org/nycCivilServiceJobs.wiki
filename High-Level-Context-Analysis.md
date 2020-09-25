@@ -17,8 +17,9 @@ User who has an account on the website and has identified themselves as a Hiring
 Admin is the one who manages and maintains the application on the backend. Admin would also be playing the lead role in user support crew.
 
 ### Data Source / Server
-The backend data manager and recommendation system. 
+The backend data manager and recommendation system.   
 
+<br/><br/>
 
 # Epics
 
@@ -30,8 +31,6 @@ Users will be able to search for NYC Jobs using specified criteria (Civil Servic
 
 ### Apply to Job via External link
 Registered Job Seekers will be redirected to the external NYC Job portal to complete their application, but prior to the redirection a verification will be done to make sure they have the appropriate exam title for the job.
-
-
 
 ### Search for Exam results
 Users will be able search for Civil Service Exam Results using specified criteria(exam number, civil service title, date the list was established, etc), along with search result filtering functionalities.

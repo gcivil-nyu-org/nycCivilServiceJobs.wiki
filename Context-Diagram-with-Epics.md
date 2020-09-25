@@ -16,5 +16,5 @@ An FAQs section that will have answers to some of the frequently asked questions
 Users can submit requests and ask questions in the Support section. These requests or questions would be handled and resolved by the Admin.
 
 ### Approve/Deny Hiring Managers Registration
-Not all the users can register as a Hiring Manager since Hiring Managers will have access to see job seekers' profiles. The user has to raise a request to be registered as a Hiring Manager.
+Not all the users can register as a Hiring Manager since Hiring Managers will have access to see job seekers' profiles. The user has to raise a request to be registered as a Hiring Manager.\
 This request will be reviewed by the admin and would be approved or denied based on the findings.

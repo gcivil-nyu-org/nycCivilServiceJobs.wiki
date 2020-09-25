@@ -4,6 +4,12 @@
 
 # User Personas
 
+### Unregistered User
+User who is visiting the website either for the first time or has not registered for creating their account yet.
+
+### Registered Job Seeker
+User who has an account on the website and has identified themselves as a Job Seeker during the Registration/Sign up process.
+
 ### Registered Hiring Manager
 User who has an account on the website and has identified themselves as a Hiring Manager during the registration process.
 
@@ -11,6 +17,17 @@ User who has an account on the website and has identified themselves as a Hiring
 Admin is the one who manages and maintains the application on the backend. Admin would also be playing the lead role in user support crew.
 
 # Epics
+
+### Register/Sign-in
+Users will be able to Register or Sign-in to the page depending on whether they are Unregistered or Registered users
+
+### Search for Job posting
+Users will be able to search for NYC Jobs using specified criteria (Civil Service Title, City Agency, Job Location, etc), filtering search results, viewing the results on a map, etc. Registered users will have the option of saving job posting. 
+
+### Apply to Job via External link
+Registered Job Seekers will be redirected to the external NYC Job portal to complete their application, but prior to the redirection a verification will be done to make sure they have the appropriate exam title for the job.
+
+
 
 ### Search for Exam results
 Users will be able search for Civil Service Exam Results using specified criteria(exam number, civil service title, date the list was established, etc), along with search result filtering functionalities.

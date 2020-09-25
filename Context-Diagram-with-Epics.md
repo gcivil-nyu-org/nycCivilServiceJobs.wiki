@@ -1,13 +1,13 @@
-## High level Context Diagram
+# High level Context Diagram
 
 ![High level Context Diagram](https://app.lucidchart.com/publicSegments/view/1280ce12-7b87-4814-ad83-5be181dc6c85/image.png)
 
-## User Personas
+# User Personas
 
 ### Administrator
 Admin is the one who manages and maintains the application on the backend. Admin would also be playing the lead role in user support crew.
 
-## Epics
+# Epics
 
 ### Maintain FAQs section
 An FAQs section that will have answers to some of the frequently asked questions users might come across during the Civil Service Application Process and while navigating the website. This section would be maintained and updated regularly by the Admin. 

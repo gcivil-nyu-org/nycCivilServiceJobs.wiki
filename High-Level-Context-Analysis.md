@@ -23,7 +23,7 @@ The backend data manager and recommendation system.
 
 # Epics
 
-### Register/Sign-in
+### Register / Sign in
 Users will be able to Register or Sign-in to the page depending on whether they are Unregistered or Registered users
 
 ### Search for Job posting

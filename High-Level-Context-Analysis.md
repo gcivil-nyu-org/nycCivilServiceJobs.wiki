@@ -1,6 +1,6 @@
 # High level Context Diagram
 
-![High level Context Diagram](https://app.lucidchart.com/publicSegments/view/1280ce12-7b87-4814-ad83-5be181dc6c85/image.png)
+![High level Context Diagram](https://github.com/gcivil-nyu-org/nycCivilServiceJobs/blob/develop/High%20Level%20Context%20Diagram.png)
 
 # User Personas
 
@@ -27,6 +27,7 @@ The backend data manager and recommendation system.
 Users will be able to Register or Sign-in to the page depending on whether they are Unregistered or Registered users
 
 ### Subscribe for Notification Services
+Registered Users can subscribe for notifications about new job postings and civil service exam scores being released.
 
 ### Search for Exam Results
 Users will be able search for Civil Service Exam Results using specified criteria(exam number, civil service title, date the list was established, etc), along with search result filtering functionalities.
@@ -56,9 +57,6 @@ This request will be reviewed by the admin and would be approved or denied based
 
 ### Notify subscribed users
 Users will be notified when relevant information regarding exam results, upcoming exams and job postings are available. 
-
-### Subscribe for Notification Services
-Registered Users can subscribe for notifications about new job postings and civil service exam scores being released.
 
 ### Update jobs and exam results in real-time
 This will include creating automated jobs and scripts to periodically fetch job postings and exam results from NYC open data and update the database.

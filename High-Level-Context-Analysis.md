@@ -57,6 +57,9 @@ This request will be reviewed by the admin and would be approved or denied based
 ### Notify subscribed users
 Users will be notified when relevant information regarding exam results, upcoming exams and job postings are available. 
 
+### Subscribe for Notification Services
+Registered Users can subscribe for notifications about new job postings and civil service exam scores being released.
+
 ### Update jobs and exam results in real-time
 This will include creating automated jobs and scripts to periodically fetch job postings and exam results from NYC open data and update the database.
 

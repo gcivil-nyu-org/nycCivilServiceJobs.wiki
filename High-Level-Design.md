@@ -3,6 +3,9 @@
 ### Registration and Verification
 ![Registration and Verification](https://github.com/gcivil-nyu-org/nycCivilServiceJobs/blob/develop/high-level-design-diagrams/UML%20Diagram%20-%20Registration%20and%20Verification.png)
 
+### Login
+![Login](https://github.com/gcivil-nyu-org/nycCivilServiceJobs/blob/develop/high-level-design-diagrams/UML%20Diagram%20-%20User%20Login)
+
 ### Personalized Dashboard
 ![Personalized Dashboard](https://github.com/gcivil-nyu-org/nycCivilServiceJobs/blob/develop/high-level-design-diagrams/UML%20Diagram-Personalized%20Dashboard.png)
 

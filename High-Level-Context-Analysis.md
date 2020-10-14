@@ -1,6 +1,6 @@
 # High level Context Diagram
 
-![High level Context Diagram](https://github.com/gcivil-nyu-org/nycCivilServiceJobs/blob/develop/High%20Level%20Context%20Diagram.png)
+![High level Context Diagram](https://github.com/gcivil-nyu-org/nycCivilServiceJobs/blob/main/High%20Level%20Context%20Diagram.png)
 
 # User Personas
 
